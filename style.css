@@ -1055,6 +1055,23 @@ a {
   text-decoration: underline;
 }
 
+.c-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  opacity: 0.95;
+}
+
+.c-map-link:hover {
+  opacity: 1;
+}
+
 .map-wrapper {
   border-radius: 18px;
   overflow: hidden;

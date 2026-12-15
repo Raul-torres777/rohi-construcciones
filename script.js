@@ -1,6 +1,6 @@
 // ROHI Construcciones — Interactividad y Cotizador Directo WhatsApp
 (function () {
-  const WA_NUMBER = '528184599089';
+  const WA_NUMBER = '528126405944';
 
   // 1. Año actual en footer
   const yearEl = document.getElementById('current-year');
@@ -99,7 +99,7 @@
     });
   });
 
-  // 7. Envío de formulario directo a WhatsApp oficial (81 8459 9089)
+  // 7. Envío de formulario directo a WhatsApp oficial (81 2640 5944)
   const quoteForm = document.getElementById('rohi-quote-form');
   if (quoteForm) {
     quoteForm.addEventListener('submit', evt => {
